@@ -3,6 +3,9 @@ implementers:
     github: "viktorsvahn"
 
 contributors:
+  - name: "Jolla Kullgren"
+    github: "jollactic"
+    email: "jolla.kullgren@kemi.uu.se"
   - name: "Joseph Hart"
     github: "joehart2001"
     email: "jh2536@cam.ac.uk"
@@ -10,5 +13,11 @@ contributors:
     github: "ElliottKasoar"
     email: "elliott.kasoar@stfc.ac.uk"
 
-# Generated for this benchmark, with no source paper
-citations: []
+# Data generated for this benchmark, with no source paper
+citations:
+ - bibtex_key: shao_finite-field_2022
+    role: inspired_by
+
+  - bibtex_key: neese2025software
+    role: reference_method
+    detail: wB97M-V
